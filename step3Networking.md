@@ -1,4 +1,4 @@
-| [Previous](https://github.com/kloct/openshift-workshop/wiki/step2PersistentVolumes) | [Next](https://github.com/kloct/openshift-workshop/wiki/step3CreatingPods) |
+| [Previous](https://github.com/kloct/openshift-workshop/wiki/step2PersistentVolumes) | [Next](https://github.com/kloct/openshift-workshop/wiki/WrapUp) |
 # Configure Bungee
 Bungee is a Minecraft server proxy that can let users connect to a multi server network though one connection.
 
