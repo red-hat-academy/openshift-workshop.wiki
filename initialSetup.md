@@ -1,3 +1,4 @@
+| [Previous](https://github.com/kloct/openshift-workshop/wiki/background) | [Next](https://github.com/kloct/openshift-workshop/wiki/step1CreatingPods) |
 # Initial Setup
 > Setting up the workshop enviornment.
 
@@ -10,3 +11,5 @@ Once you have that installed and started minishift you will be given a url to ac
 You may want to run minishift with more than the default 4GB of RAM.
 
 To do that type add `--memory 8GB` to the end of the `minishift start` command when you are starting the cluster replacing `8GB` with your desired amount of memory.
+
+| [Previous](https://github.com/kloct/openshift-workshop/wiki/background) | [Next](https://github.com/kloct/openshift-workshop/wiki/step1CreatingPods) |

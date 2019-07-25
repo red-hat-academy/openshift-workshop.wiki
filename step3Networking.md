@@ -1,3 +1,4 @@
+| [Previous](https://github.com/kloct/openshift-workshop/wiki/step1CreatingPods) | [Next](https://github.com/kloct/openshift-workshop/wiki/step3CreatingPods) |
 # Configure Bungee
 Bungee is a Minecraft server proxy that can let users connect to a multi server network though one connection.
 
@@ -70,3 +71,5 @@ Now see what port the server is exposed on.
 `oc get svc/bungee-ingress` the second port is the one you need to connect
 
 Now you should be able to connect to the server
+
+| [Previous](https://github.com/kloct/openshift-workshop/wiki/step2CreatingPods) | [Next](https://github.com/kloct/openshift-workshop/wiki/WrapUp) |

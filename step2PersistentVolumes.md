@@ -1,3 +1,4 @@
+| [Previous](https://github.com/kloct/openshift-workshop/wiki/step1CreatingPods) | [Next](https://github.com/kloct/openshift-workshop/wiki/step3CreatingPods) |
 # Introduction
 > Objective: Make data persistent in OpenShift.
 
@@ -141,3 +142,4 @@ To go over the steps in brief again you:
 Now repeat these steps for the other pods `smp, bungee` changing the name hub appropriately
 
 For bungee the container directory is `/server` not `/data`
+| [Previous](https://github.com/kloct/openshift-workshop/wiki/step1CreatingPods) | [Next](https://github.com/kloct/openshift-workshop/wiki/step3CreatingPods) |
