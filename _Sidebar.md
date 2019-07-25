@@ -1,5 +1,6 @@
-## Table of Contents
+## Contents
 * [Home](https://github.com/Kloct/openshift-workshop/wiki/home)
+* [Background](https://github.com/Kloct/openshift-workshop/wiki/background)
 * [Initial Setup](https://github.com/Kloct/openshift-workshop/wiki/initial-setup)
 ***
 ### Workshop Step By Step
