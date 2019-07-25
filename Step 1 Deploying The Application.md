@@ -1,4 +1,3 @@
-| [Previous](https://github.com/kloct/openshift-workshop/wiki/initialSetup) | [Next](https://github.com/kloct/openshift-workshop/wiki/step2PersistentVolumes) |
 # Introduction
 > Objective: Create a minecraft server app
 
@@ -119,4 +118,3 @@ If you need to for better performance, you can add these enviornemnt varriables 
 INIT_MEMORY=512M
 MAX_MEMORY=512M
 ```
-| [Previous](https://github.com/kloct/openshift-workshop/wiki/initialSetup) | [Next](https://github.com/kloct/openshift-workshop/wiki/step2PersistentVolumes) |

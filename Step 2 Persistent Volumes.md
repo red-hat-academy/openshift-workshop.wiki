@@ -1,4 +1,3 @@
-| [Previous](https://github.com/kloct/openshift-workshop/wiki/step1CreatingPods) | [Next](https://github.com/kloct/openshift-workshop/wiki/step3Networking) |
 # Introduction
 > Objective: Make data persistent in OpenShift.
 
