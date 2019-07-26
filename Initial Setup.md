@@ -1,4 +1,3 @@
-# Initial Setup
 > Setting up the workshop enviornment.
 
 This workshop is designed to work with Minishift but it will also work with any OpenShift or OKD derivative with little modification.

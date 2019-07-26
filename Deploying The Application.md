@@ -1,4 +1,3 @@
-# Introduction
 > Objective: Create a minecraft server app
 
 One or more containers in an OpenShift cluster are configured in what is called a pod. Pods are distributed across cluster nodes which contain the resourses and services required to run the containers.
@@ -103,7 +102,7 @@ The `dc` is used to specify the resource type for each application that you are 
 
 Now the applications will start a new deployment with those new enviornment varriables.
 
-# Afterward
+# What is Configured So Far
 Now you should have two apps running. These are both minecraft servers and are configured to run on PaperSpigot.
 
 Add One more application called `bungee` using either the Web UI or CLI.

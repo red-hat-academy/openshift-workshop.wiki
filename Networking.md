@@ -1,7 +1,6 @@
-# Configure Bungee
-Bungee is a Minecraft server proxy that can let users connect to a multi server network though one connection.
+>Bungee is a Minecraft server proxy that can let users connect to a multi server network though one connection.
 
-## Configuring Bungee
+# Configuring Bungee
 The First things you need to do to configure Bungee is switch both of the game server to online mode.
 
 This can be easily accomplished with enviornment varriables.

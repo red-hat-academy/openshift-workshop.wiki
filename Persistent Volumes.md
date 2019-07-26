@@ -1,4 +1,3 @@
-# Introduction
 > Objective: Make data persistent in OpenShift.
 
 So now we have the game server running. Only problem is now that our configuration, and world isn't saved when a new deployment of the pod is made.
@@ -111,7 +110,7 @@ The above command modifies the current deployment config of hub (`--overwrite`).
 
 It makes the volume called hub-storage(`--name=hub-storage`) use the persistent volume claim(`-t pvc`) called hubclaim(`--claim-name=hubclaim`).
 
-# Conclusion
+# Testing Data Persistence
 After entering in the command from the last step you should see the pod start a new deployment.
 
 Connect to the terminal of the hub
