@@ -1,11 +1,11 @@
-> Objective: Make data persistent in OpenShift.
+> Objective: Make data persistent in OKD.
 
 So now we have the game server running. Only problem is now that our configuration, and world isn't saved when a new deployment of the pod is made.
 
-This may seem strange but that is because the containers used in the cluster are ephemeral by nature; meaning that any data they hold is temporary. This is perfect for services that are **stateless**, or don't need to store data, like web servers, but not so good for **stateful** services like databases or well, minecraft servers.
+This may seem strange but that is because the containers used in the cluster are ephemeral by nature; meaning that any data they hold is temporary. This is perfect for services that are **stateless**, or don't need to store data, like web servers, but not so good for **stateful** services like databases or well, Minecraft servers.
 
 # Persistent Volumes
-So a our Minecraft server is stateful. How do we save the data?
+So our Minecraft server is stateful. How do we save the data?
 Well in the containerized world there are a few ways to do this but the way we are going to use is persistent volumes.
 
 A 
@@ -23,13 +23,13 @@ Take note of the volume name that mounts to the directory `/data` in the pod.
 There are a ton of ways you can setup the storage for a volume. You could use NFS, or GlusterFS, even something like Amazon's Elastic Block Storage (AWS EBS). In this exercise we will be simply be creating a volume backend directory on the local Minishift virtual machine.
 
 ### Creating the directory:
-The first thing you will need to do is create a folder on the minishift virtual machine.
+The first thing you will need to do is create a folder on the Minishift virtual machine.
 First connect to the vm by typing `minishift ssh` into the terminal.
 Next type `sudo -i` to gain super user privileges
 
 You will now create the folder for the volume to mount to
 
-Create a new directory called hub inside a directory called minecraft.
+Create a new directory called hub inside a directory called `minecraft`.
 
 `mkdir -p /mnt/sda1/var/lib/minishift/openshift.local.volumes/pv/minecraft-server/hub`
 
@@ -42,11 +42,11 @@ Now that the directory is accessible you there is one more thing you have to do.
 `chcon -Rt svirt_sandbox_file_t /mnt/sda1/var/lib/minishift/openshift.local.volumes/pv`
 ***
 ### Persistent Volume:
-Next you have to mount a **PersistentVolume** to the directory you just created making is accessible by openoshift.
+Next you have to mount a **PersistentVolume** to the directory you just created making is accessible by OKD.
 
 * Exit minishift ssh back to your machine.
 * Login to the cluster with `oc login -u system:admin` 
-  * If the oc command isn't recongnized type `eval $(minishift oc-env)` to add it to your `$PATH`
+  * If the oc command isn't recognized type `eval $(minishift oc-env)` to add it to your `$PATH`
 
 * Once logged in switch to the minecraft-server project.
 
