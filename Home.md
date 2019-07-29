@@ -6,7 +6,7 @@ Section | Description
 ---|---
 [Home](https://github.com/Kloct/openshift-workshop/wiki/home) | This page. Briefly Describes the workshop structure
 [Background](https://github.com/Kloct/openshift-workshop/wiki/background) | Gives information about the underlying systems used in this workshop
-[Inital Setup](https://github.com/Kloct/openshift-workshop/wiki/initial-setup) | Goes through how to get started using minishift
+[Initial Setup](https://github.com/Kloct/openshift-workshop/wiki/initial-setup) | Goes through how to get started using Minishift
 [Step 1](https://github.com/Kloct/openshift-workshop/wiki/deploying-the-application) | Deploying the Minecraft server and reverse proxy applications
 [Step 2](https://github.com/Kloct/openshift-workshop/wiki/persistent-volumes) | Setting up Persistent Storage for the applications
 [Step 3](https://github.com/Kloct/openshift-workshop/wiki/networking) | Connecting the applications together and exposing the application so it can be accessed from outside the cluster
