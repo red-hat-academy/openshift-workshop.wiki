@@ -4,7 +4,7 @@ One or more containers in an OpenShift cluster are configured in what is called 
 
 We're going to be using a publicly avalible image from the Docker Hub to deploy our minecraft server on openshift.
 
-This guide will cover 2 ways to create new apps in OpenShift. The first is though the web console and the second is in the oc cli.
+This guide will cover 2 ways to create new apps in OpenShift. The first is through the web console and the second is in the oc cli.
 ***
 ## Creating a project in the web console
 Before doing anything you need to create a project for all of your apps to run in.
