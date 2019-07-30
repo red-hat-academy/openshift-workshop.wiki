@@ -14,6 +14,6 @@ Section | Description
 
 The guided part of the workshop should be completed in order.
 
-If you are unfamiliar with containers a [background](https://github.com/Kloct/openshift-workshop/wiki/background) section is provided to give you some information on what exactly OKD is and how it operates.
+If you are unfamiliar with containers, a [background](https://github.com/Kloct/openshift-workshop/wiki/background) section is provided to give you some information on what exactly OKD is and how it operates.
 
 If you see any errors in this workshop be sure to report them!
