@@ -5,7 +5,7 @@
 A **container** is just bundle of tools that an application needs to run. When running applications in containers all of their dependancies are included, they are given exactly what they need and nothing more. This allows the application to perform in a predictable manor no matter where it is deployed.
 
 ### Difference Between Containers and Virtual Machines
-A **virtual machine** can also be used to separate and application but virtual machines are by comparison "heavy". When you run a virtual machine you run them on a hypervisor which provides all of the resources necessary to run an operating system where you then install your applications.
+**Virtual machines** can also be used to separate applications but virtual machines are by comparison "heavy". When you run a virtual machine you run them on a hypervisor which provides all of the resources necessary to run an operating system where you then install your applications.
 
 With containers a **container manager** provides access to the basic services of the underlying operating system. You then add whatever you need to the container to get your application running.
 
