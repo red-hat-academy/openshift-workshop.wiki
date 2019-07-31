@@ -1,15 +1,11 @@
->This section will provide a little background on some of the underlying systems that enable OKD.
-
 # Containers
 ## What are containers?
-A **container** is just bundle of tools that an application needs to run. When running applications in containers all of their dependancies are included, they are given exactly what they need and nothing more. This allows the application to perform in a predictable manor no matter where it is deployed.
+A **container** is a bundle of tools that provide a way to package an application’s code, configurations, and dependencies to run smoothly and reliability. Containers isolate software from its environment, allowing applications to be easily deployed across different environments and perform in a predictable manner.
 
-### Difference Between Containers and Virtual Machines
-**Virtual machines** can also be used to separate applications but virtual machines are by comparison "heavy". When you run a virtual machine you run them on a hypervisor which provides all of the resources necessary to run an operating system where you then install your applications.
+### What is the Difference Between Containers and Virtual Machines?
+Similar to containers, **virtual machines** can be used to separate applications but are, by comparison, considered "heavy". Each VM requires its own underlying OS which can take up a lot of system resources. A virtual machine runs on a hypervisor which provides all of the resources necessary to run an operating system on which to install your applications.
 
-With containers a **container manager** provides access to the basic services of the underlying operating system. You then add whatever you need to the container to get your application running.
-
-The difference between the two being that with a container you don't have to recreate the whole operating system. Virtual machines have a lot more overhead and containers are designed to be lightweight and operate in environments where thousands of other containers are being used.
+In comparison, with containers, you do not have to re-create the operating system as each container shares the host OS kernel and all associated binaries and libraries. A **container manager** provides access to the basic services of the underlying operating system where you can add whatever you need to the container to get your application running. Containers are designed to be lightweight and operate in environments where thousands allow servers to run multiple isolated, and predictable workloads without reproducing OS code.
 
 # Container Ecosystem
 ## Where does OKD fit into this?
@@ -18,8 +14,8 @@ OKD is a **container platform** responsible for automating the packaging and loa
 ## What is Kubernetes?
 Kubernetes is the **container orchestrator** used by OKD to manage containers in a clustered environment. Kubernetes helps keep applications running ensuring that the cluster's applications and resources remain highly available.
 
-## How do containers store data?
-Containers are made to be spun up and torn down constantly. A container may be running on one machine for a time then be told to move to another by an orchestrator. The container will then be spun up again on the new machine and will keep all of its dependancies and software but not its storage. This is done on purpose to keep the container lightweight.
+## How do Containers Store Data?
+Containers are made to be spun up, and torn down, constantly. A container may be running on one machine for a time then be told to move to another by an orchestrator. The container will then be spun up again on the new machine and will keep all of its dependencies and software, but not its storage as this keeps the container lightweight.
 
-### But What if you want to store data?
-While some applications don't need to store data, many do. Think of a database for example, it would be terrible if every time your database container is restarted all of the data is erased. Luckily there is a simple scalable solution available for this problem. In [Step 2](https://github.com/Kloct/openshift-workshop/wiki/persistent-volumes) this will be covered in greater detail.
+### What If You Need to Store Data?
+While some applications don't need to store data, many do. Think of a database, for example. Databases are meant to store data. Imagine every time you restart your database container, all of the data is erased. Luckily, there is a simple, scalable solution available that we will explore in [Step 2](https://github.com/Kloct/openshift-workshop/wiki/persistent-volumes) of this workshop.
