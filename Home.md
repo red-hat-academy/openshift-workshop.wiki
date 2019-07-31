@@ -10,7 +10,7 @@ Section | Description
 [Step 1](https://github.com/Kloct/openshift-workshop/wiki/deploying-the-application) | Deploying the Minecraft server and reverse proxy applications
 [Step 2](https://github.com/Kloct/openshift-workshop/wiki/persistent-volumes) | Setting up Persistent Storage for the applications
 [Step 3](https://github.com/Kloct/openshift-workshop/wiki/networking) | Connecting the applications together and exposing the application so it can be accessed from outside the cluster
-[Afterward](https://github.com/Kloct/openshift-workshop/wiki/afterward) | Overview of the skills learned within the workshop and application of skill sets going forward  in brief what was covered and what you can do with the skills learned in this workshop.
+[Wrap Up](https://github.com/Kloct/openshift-workshop/wiki/afterward) | Overview of the skills learned within the workshop and application of skill sets going forward  in brief what was covered and what you can do with the skills learned in this workshop.
 
 This workshop is separated into several steps that should be completed in order. 
 
