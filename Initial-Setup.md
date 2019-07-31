@@ -1,4 +1,4 @@
-> Setting up the workshop enviornment.
+> Setting up the workshop environment.
 
 This workshop is designed to work with Minishift but it will also work with any OpenShift or OKD derivative with little modification.
 
