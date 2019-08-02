@@ -111,9 +111,3 @@ Add One more application called `bungee` using either the Web UI or CLI.
 * Use this image to create the app `itzg/bungeecord`
 
 After this you should have 3 apps running in the `minecraft-server` project
-
-If you need to for better performance, you can add these environment variables to all of your applications to free up more ram.
-```
-INIT_MEMORY=512M
-MAX_MEMORY=512M
-```
