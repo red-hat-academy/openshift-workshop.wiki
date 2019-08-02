@@ -10,7 +10,7 @@ This guide will cover 2 ways to create new apps in OKD. The first is through the
 Before doing anything you need to create a project for all of your apps to run in.
 
 * Navigate to the web console.
-* One the home page click create new project.
+* One the home page click `Create Project`.
 * Name the project `minecraft-server`
 * You can also add a Display name and Description if you would like.
 
