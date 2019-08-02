@@ -45,18 +45,18 @@ by adding the following immediately after 'docker run':
   -e EULA=TRUE
  ```
  This error is because the Minecraft server application requires you to set the EULA environment variable to TRUE signifying that you accept the EULA.
-* Navigate to *Application -> Deployments -> hub -> Environment*
+* Navigate to *Applications -> Deployments -> hub -> Environment*
 * Now add a `EULA` environment variable with a value of `true`
 * Click `Save`
 
 ![Environment Tab](./Screenshots/addEnv.png)
 
-* Navigate to *Deployment -> Pods -> hub-X-XXXXX -> Logs*
+* Navigate to *Applications -> Pods -> hub-X-XXXXX -> Logs*
 * Now you will see your application deploying
 
 By changing the environment variable and clicking save you triggered a new deployment of the application.
 
-You can also set the environment varriables in the a similar way when you create the application.
+You can also set the environment variables in the a similar way when you create the application.
 
 > See the [itzg/minecraft-server](https://hub.docker.com/r/itzg/minecraft-server/) docker hub page for more documentation on the available environment variables for this image.
 
