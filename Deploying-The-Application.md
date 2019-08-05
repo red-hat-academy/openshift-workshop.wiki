@@ -98,7 +98,7 @@ Add an environment variable called `TYPE` and set it's value to `PAPER` in both 
 
 `oc set env dc/hub TYPE=PAPER`
 
-The `dc` is used to specify the resource type for each application that you are modifying. `dc` stands for **Deployment Config** which are the instructions for creating the application. We will cover deployment config more in [step 2](./step2PersistentVolumes.md).
+The `dc` is used to specify the resource type for each application that you are modifying. `dc` stands for **Deployment Config** which are the instructions for creating the application. We will cover deployment config more in [step 2](https://github.com/red-hat-academy/openshift-workshop/wiki/persistent-volumes).
 
 Now the applications will start a new deployment with those new environment variables.
 
