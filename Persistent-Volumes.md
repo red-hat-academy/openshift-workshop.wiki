@@ -1,21 +1,21 @@
 > Objective: Make data persistent in OKD.
 
-So now we have the game server running. Only problem is now that our configuration, and world isn't saved when a new deployment of the pod is made.
+Now the game servers are running, but the world isn't saved when a new deployment of the pod is rolled out.
 
-This may seem strange but that is because the containers used in the cluster are ephemeral by nature; meaning that any data they hold is temporary. This is perfect for services that are **stateless**, or don't need to store data, like web servers, but not so good for **stateful** services like databases or well, Minecraft servers.
+This may seem strange but that is because containers, which make up the cluster, are ephemeral by nature; meaning that any data they hold is temporary. This is perfect for services that are **stateless**, or don't need to store data, like web servers, but not so good for **stateful** services like databases or well, Minecraft servers.
 
 # Persistent Volumes
 So our Minecraft server is stateful. How do we save the data?
-Well in the containerized world there are a few ways to do this but the way we are going to use is persistent volumes.
+In the containerized world there are a few ways to do this but the way we are going to use is persistent volumes.
 
 A 
 **volume** is just a place to store data. When you tell a container to use a volume you are mounting that volume to the container.
 
 In the OpenShift web console navigate to: *Application -> Deployments -> hub -> Configuration*
 
-Here you will find an overview of the deployment configuration for the hub pod. A **deployment configuration** (dc) contains instructions that tell the cluster how to rollout a pod. Under Volumes you can see the volumes available to the pod. Notice that the type field it says empty dir. This means that OpenShift has no where to save the data during a new deployment so the data will be lost.
+Here you will find an overview of the deployment configuration for the hub pod. A **deployment configuration** (dc) contains instructions that tell the cluster how to rollout a pod. Under Volumes you can see the volumes available to the pod. Notice that the type field it says `empty dir`. This means that OpenShift has no where to save data during a new deployment so all data in the container will be lost.
 
-What we will be doing is creating a volume that is persistent and adding it to the deployment config.
+To change this, you can create a volume that is persistent and modify the deployment config to use that volume.
 
 Take note of the volume name that mounts to the directory `/data` in the pod.
 ***
@@ -29,7 +29,7 @@ Next type `sudo -i` to gain super user privileges
 
 You will now create the folder for the volume to mount to
 
-Create a new directory called hub inside a directory called `minecraft`.
+Create a new directory called hub inside a directory called `minecraft-server`.
 
 `mkdir -p /mnt/sda1/var/lib/minishift/openshift.local.volumes/pv/minecraft-server/hub`
 
@@ -46,14 +46,14 @@ Next you have to mount a **PersistentVolume** to the directory you just created 
 
 * Exit minishift ssh back to your machine.
 * Login to the cluster with `oc login -u system:admin` 
-  * If the oc command isn't recognized type `eval $(minishift oc-env)` to add it to your `$PATH`
+  * If the oc command isn't recognized type `minishift oc-env` and see the command to add it to add it to your `$PATH`
 
 * Once logged in switch to the minecraft-server project.
 
 * Create and edit a new file called `hubpv.yml`.
   * Here you will define the persistent volume.
   * This definition will mount the folder you just created as persistent volume called *hub*.
-  * Add the folowing to mount the folder you created as a persistent volume:
+  * Add the following to mount the folder you created as a persistent volume:
 ```
 apiVersion: v1
 kind: PersistentVolume
