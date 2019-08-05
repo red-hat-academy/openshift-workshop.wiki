@@ -10,7 +10,7 @@ Change the server.properties value of `online-mode` to `false` for both smp and 
 
 After this you need to start a new deployment both applications.
 
-*Application -> Deployments -> bungee -> `Deploy`*
+*Application -> Deployments -> (smp and hub) -> `Deploy`*
 ## Networking
 
 In OpenShift every time a new pod is created it gets a new ip address. When configuring inter-pod communication you should use the domain name instead. For out services the internal domain names are:
