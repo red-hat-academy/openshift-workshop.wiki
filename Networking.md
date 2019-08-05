@@ -85,4 +85,4 @@ Now see what port the server is exposed on.
 ## Connecting to the Server
 If you have access to a [Minecraft](https://www.minecraft.net) java account you can now connect to the server
 
-The connection info for the server is the Hostname that you noted earlier followed by the port from the node port service separated by a colon.
+The connection info for the server is the Hostname that you noted earlier (excluding "http://") followed by the port from the node port service separated by a colon.
