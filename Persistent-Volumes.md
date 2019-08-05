@@ -136,8 +136,7 @@ To go over the steps in brief again you:
 2) Created a PersistentVolume
 3) Created a PersistentVolumeClaim
 4) Added the PersistentVolumeClaim to the deployment config of the hub pod
-
+## SMP and Bungee
 Now repeat these steps for the other pods `smp, bungee` changing the name hub appropriately
 
 For bungee the container directory is `/server` not `/data`
-| [Previous](https://github.com/kloct/openshift-workshop/wiki/step1CreatingPods) | [Next](https://github.com/kloct/openshift-workshop/wiki/step3Networking) |
