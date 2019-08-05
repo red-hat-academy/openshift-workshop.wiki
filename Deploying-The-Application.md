@@ -26,7 +26,7 @@ Click the project you just created to enter it
 
 * Now click the `Image Name` radio as we will be using an image from the docker hub
 * Type `itzg/minecraft-server` and click the magnifying glass
-* Change the name of the application to hub
+* Change the name of the application to *hub*
 * Now click `Deploy`
 ***
 ## Diagnosing the Application
