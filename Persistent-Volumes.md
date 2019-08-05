@@ -110,23 +110,7 @@ The above command modifies the current deployment config of hub (`--overwrite`).
 
 It makes the volume called hub-storage(`--name=hub-storage`) use the persistent volume claim(`-t pvc`) called hubclaim(`--claim-name=hubclaim`).
 
-# Testing Data Persistence
-After entering in the command from the last step you should see the pod start a new deployment.
-
-Connect to the terminal of the hub
-
-*Application -\> pods -\> hub-\*\*\*-\*\*\* -\> Terminal*
-
-* Add a player to the ops list (if you have a minecraft java account make this your account)
-
-    `op player`
-
-* Now type `ops` to see the changes.
-
-* Navigate to hub's deployment *Application -> Deployment -> hub*
-* Now click `Deploy` to start a new deployment
-* Wait for the deployment to finish and then go back to the terminal and type `ops`
-* You should see that the ops list now didn't change
+## Container Data is Persistent
 
 It took a few steps but now you have made the /data directory in this pod persistent!
 
