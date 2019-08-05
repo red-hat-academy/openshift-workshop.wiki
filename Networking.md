@@ -3,7 +3,7 @@
 # Configuring Bungee
 The First things you need to do to configure Bungee is switch both of the game server to online mode.
 
-In the minishift vm, Navigate to the smp and hub volumes you created earlier.
+In the minishift vm, Navigate to the smp and hub volume directories you created earlier.
 `/mnt/sda1/var/lib/minishift/openshift.local.volumes/pv/minecraft-server`
 
 Change the server.properties value of `online-mode` to `false` for both smp and hub.
