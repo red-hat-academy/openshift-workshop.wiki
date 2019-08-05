@@ -1,7 +1,7 @@
 >Bungee is a Minecraft server proxy that can let users connect to a multi server network though one connection.
 
 # Configuring Bungee
-The First things you need to do to configure `bungee` is switch both of the game servers to online mode.
+The first things you need to do to configure `bungee` is switch both of the game servers to offline mode.
 
 In the minishift vm, Navigate to the smp and hub volume directories you created earlier.
 `/mnt/sda1/var/lib/minishift/openshift.local.volumes/pv/minecraft-server`
