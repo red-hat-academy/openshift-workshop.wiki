@@ -35,7 +35,7 @@ Create a new directory called hub inside a directory called `minecraft-server`.
 
 Then set it's permission to rwx for user group and other.
 
-`chmod 777 -R /mnt/sda1/var/lib/minishift/openshift.local.volumes/pv`
+`chmod 777 -R /mnt/sda1/var/lib/minishift/openshift.local.volumes/pv/minecraft-server/hub`
 
 Now that the directory is accessible you there is one more thing you have to do. SELinux, by default doesn't allow container volumes to access storage on their host machine. So you have to change the context of the folder to allow it. 
 
