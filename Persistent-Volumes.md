@@ -1,6 +1,6 @@
 > Objective: Make data persistent in OKD.
 
-Now the game servers are running, but the world isn't saved when a new deployment of the pod is rolled out.
+Now the game servers are running but every time a new deployment of the applications is started all of the data is reset. This means that the server configuration, plugins, and worlds are all erased when there is a new deployment.
 
 This may seem strange but that is because containers, which make up the cluster, are ephemeral by nature; meaning that any data they hold is temporary. This is perfect for services that are **stateless**, or don't need to store data, like web servers, but not so good for **stateful** services like databases or well, Minecraft servers.
 
