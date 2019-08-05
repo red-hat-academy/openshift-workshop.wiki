@@ -8,4 +8,4 @@
   * [Step 2: Persistent Volumes](https://github.com/Kloct/openshift-workshop/wiki/persistent-volumes)
   * [Step 3: Networking](https://github.com/Kloct/openshift-workshop/wiki/networking)
 ***
-* [Afterward](https://github.com/Kloct/openshift-workshop/wiki/afterward)
+* [Wrap Up](https://github.com/Kloct/openshift-workshop/wiki/wrap-up)
