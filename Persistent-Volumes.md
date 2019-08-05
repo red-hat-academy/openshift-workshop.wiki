@@ -65,7 +65,7 @@ spec:
  accessModes:
   - ReadWriteOnce
  hostPath:
-  path: /mnt/sda1/var/lib/minishfit/openshift.local.volumes/pv/minecraft-server/hub
+  path: /mnt/sda1/var/lib/minishift/openshift.local.volumes/pv/minecraft-server/hub
 ```
 
 * Now add this definition for the persistent volume to the minecraft-server project
