@@ -10,6 +10,7 @@ This guide will cover 2 ways to create new apps in OKD. The first is through the
 Before doing anything you need to create a project for all of your apps to run in.
 
 * Navigate to the web console.
+* login as `developer` if prompted using any non-blank password
 * One the home page click `Create Project`.
 * Name the project `minecraft-server`
 * You can also add a Display name and Description if you would like.
@@ -60,7 +61,7 @@ You can also set the environment variables in the a similar way when you create 
 
 > See the [itzg/minecraft-server](https://hub.docker.com/r/itzg/minecraft-server/) docker hub page for more documentation on the available environment variables for this image.
 
-# Creating a new app in the Command Line
+# Creating a another app in the Command Line
 To access the command line for your cluster you must first add the oc binary to your `$PATH` so that you can use the `oc` command.
 
 Luckily minishift provides and easy command for you to do this.
@@ -69,7 +70,7 @@ Luckily minishift provides and easy command for you to do this.
 
 Use the command they provide to configure your shell.
 
-* Now login to the cluster as developer using any password if prompted
+* Now login to the cluster as developer using any non-blank password if prompted
 
   `oc login -u developer`
 
