@@ -9,7 +9,7 @@ In comparison, with containers, you do not have to re-create the operating syste
 
 # Container Ecosystem
 ## Where does OKD fit into this?
-**Origin Community Distribution of Kubernetes (OKD)** is a **container platform** responsible for automating the packaging and loading of containers. It is used to aid the development and deployment of containerized applications. You can build, host, deploy, manage, and scale multi-container applications all using a container platform such as OKD.
+Origin Community Distribution of Kubernetes (**OKD**) is a **container platform** responsible for automating the packaging and loading of containers. It is used to aid the development and deployment of containerized applications. You can build, host, deploy, manage, and scale multi-container applications all using a container platform such as OKD.
 
 ## What is Kubernetes?
 Kubernetes is the **container orchestrator** used by OKD to manage containers in a clustered environment. Kubernetes helps keep applications running ensuring that the cluster's applications and resources remain highly available.
